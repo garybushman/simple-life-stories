@@ -1,0 +1,76 @@
+# Great Jokes (Not Reagan's)
+
+Reagan's jokes have their own repo. These are other people's — chosen for
+the same qualities: dry, simple-life grounded, and carrying a small truth
+inside the laugh. Attribution for jokes is often murky; labels say so.
+
+---
+
+## ST-021 — "When you come to a fork in the road, take it"
+
+- **Theme:** decisions, indecision, directions
+- **Hook:** "Yogi Berra was giving directions to his house."
+- **Tell it:** Berra explained that when you get to a fork in the road —
+  his house could be reached either way around a loop — "take it." The
+  line became famous as a Berra-ism: nonsense on the surface, perfectly
+  sensible underneath.
+- **The turn:** Sometimes the agonizing choice does not matter because
+  both roads arrive; the real mistake is standing at the fork.
+- **Use when:** someone is paralyzed between two roughly equal options.
+- **Avoid when:** the choice genuinely matters and deserves analysis.
+- **End with:** "Is this a fork where both ways arrive?"
+- **Provenance:** Attributed — Yogi Berra; he used it as the title of his
+  2001 book *When You Come to a Fork in the Road, Take It!*
+
+## ST-022 — "Any club that would have me as a member"
+
+- **Theme:** self-knowledge, belonging, standards
+- **Quote:** "I refuse to join any club that would have me as a member."
+  — attributed to Groucho Marx
+- **Context:** The line is usually told as Groucho resigning from a club
+  by telegram. Whether or not he sent it, the joke survives because it
+  compresses a real feeling: the suspicion that any group eager to have
+  us cannot be very selective.
+- **Use when:** talking about status, exclusivity, or why being wanted
+  sometimes lowers the value of the thing that wants us.
+- **Avoid when:** someone has just been rejected and needs comfort, not
+  paradox.
+- **End with:** "Which clubs do we only want because they might say no?"
+- **Provenance:** Attributed — Groucho Marx; the resignation-letter story
+  is likely embellished, and earlier versions of the joke exist.
+
+## ST-023 — "Tomorrow I shall be sober"
+
+- **Theme:** wit under attack, temporary vs. permanent flaws
+- **Hook:** "At a party, a woman is said to have told Churchill, 'Winston,
+  you are drunk.'"
+- **Tell it:** The famous reply: "And you, madam, are ugly. But tomorrow
+  I shall be sober." The exchange is retold with different women, places,
+  and wording — a sign that it has been polished by generations of
+  storytellers, whoever said it first.
+- **The turn:** The comeback works by separating what can change by
+  morning from what cannot.
+- **Use when:** discussing comebacks, insults, or the difference between
+  a state and a trait. Handle with care: the joke is at someone's expense.
+- **Avoid when:** it would license cruelty; wit is not the same as
+  kindness, and the story knows it.
+- **End with:** "Which of our flaws are 'drunk' and which are 'ugly' —
+  temporary or built in?"
+- **Provenance:** Likely apocryphal as a Churchill exchange — earlier
+  versions of the joke predate him. Tell it as a story about a comeback,
+  not as history.
+
+## ST-024 — "So far, so good"
+
+- **Theme:** mortality, optimism, statistics of one
+- **Quote:** "I intend to live forever. So far, so good."
+  — Steven Wright
+- **Context:** A one-liner from the deadpan comedian Steven Wright. The
+  humor is in the evidence offered: a perfect record, so far, in a sample
+  that cannot prove the claim.
+- **Use when:** talking about survivorship bias, streaks, or the cheerful
+  logic of "it has never happened to me."
+- **Avoid when:** someone is facing real illness or loss.
+- **End with:** "Where else is 'so far, so good' doing the work of an
+  argument?"
+- **Provenance:** Attributed — Steven Wright, stand-up one-liner.

@@ -17,3 +17,15 @@ renumbered; the training repo references stories by these IDs.
 | ST-010 | Diogenes and Alexander | contentment, power | anecdote | Attributed (Plutarch et al.) |
 | ST-011 | "What the hell is water?" | awareness, attention | speech parable | Documented (Wallace, 2005) |
 | ST-012 | The chalk mark | expertise, judgment | anecdote | Attributed (Steinmetz) |
+| ST-013 | "Would I be wearing this one?" (Lincoln) | self-deprecation | anecdote | Attributed |
+| ST-014 | Diogenes and the plucked chicken | definitions vs. reality | anecdote | Attributed (Diogenes Laertius) |
+| ST-015 | Nasreddin's coat at dinner | status, appearances | anecdote | Folk tale (Nasreddin) |
+| ST-016 | Feynman and the Los Alamos safes | curiosity, systems | anecdote | Documented (Feynman memoir) |
+| ST-017 | "You are the easiest person to fool" (Feynman) | self-deception | quote | Documented (1974 address) |
+| ST-018 | "Worth doing badly" (Chesterton) | perfectionism, amateur joy | quote | Documented (1910) |
+| ST-019 | "Or needs to" (Twain) | shame, human nature | quote | Documented (1897) |
+| ST-020 | 地上本没有路 (Lu Xun) | hope, paths | quote | Documented (1921) |
+| ST-021 | "When you come to a fork in the road, take it" (Berra) | decisions | joke | Attributed |
+| ST-022 | "Any club that would have me as a member" (Groucho) | belonging, status | joke | Attributed |
+| ST-023 | "Tomorrow I shall be sober" | wit, temporary flaws | joke | Likely apocryphal (Churchill) |
+| ST-024 | "So far, so good" (Steven Wright) | mortality, survivorship | joke | Attributed |
