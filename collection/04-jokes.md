@@ -74,3 +74,22 @@ inside the laugh. Attribution for jokes is often murky; labels say so.
 - **End with:** "Where else is 'so far, so good' doing the work of an
   argument?"
 - **Provenance:** Attributed — Steven Wright, stand-up one-liner.
+
+## ST-028 — "I can resist everything except temptation" (Wilde)
+
+- **Theme:** self-knowledge, willpower, honest weakness
+- **Quote:** "I can resist everything except temptation." — Oscar Wilde,
+  spoken by Lord Darlington in *Lady Windermere's Fan*
+- **Context:** In Act I, Lord Darlington has just said something he
+  perhaps should not have, and offers this as his excuse. The line
+  confesses weakness in the grammar of strength: everything is under
+  control, except the one thing that matters.
+- **Use when:** willpower is being discussed as if it were a simple
+  yes-or-no trait, and a little honesty would help.
+- **Avoid when:** someone is dealing with a temptation that is not
+  funny to them.
+- **End with:** "What is the 'everything' we can resist — and what is
+  the exception?"
+- **Provenance:** Documented — *Lady Windermere's Fan*, Act I; first
+  performed 1892, published 1893. A character's line, not Wilde
+  speaking for himself.

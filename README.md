@@ -63,9 +63,11 @@ Each entry uses the same shape:
 ## Files
 
 - `collection/01-starter-twelve.md` — the first twelve candidate stories
-- `collection/02-anecdotes.md` — interesting anecdotes (ST-013–ST-016)
-- `collection/03-quotes.md` — famous quotes (ST-017–ST-020)
-- `collection/04-jokes.md` — great jokes, not Reagan's (ST-021–ST-024)
+- `collection/02-anecdotes.md` — interesting anecdotes (ST-013–ST-016,
+  ST-026–ST-027)
+- `collection/03-quotes.md` — famous quotes (ST-017–ST-020, ST-025)
+- `collection/04-jokes.md` — great jokes, not Reagan's (ST-021–ST-024,
+  ST-028)
 - `INDEX.md` — every entry by ID, theme, type, and provenance
 - `CANDIDATES.md` — sources and traditions to mine next, and the inbox for
   stories heard or remembered

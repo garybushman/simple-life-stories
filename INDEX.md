@@ -29,3 +29,7 @@ renumbered; the training repo references stories by these IDs.
 | ST-022 | "Any club that would have me as a member" (Groucho) | belonging, status | joke | Attributed |
 | ST-023 | "Tomorrow I shall be sober" | wit, temporary flaws | joke | Likely apocryphal (Churchill) |
 | ST-024 | "So far, so good" (Steven Wright) | mortality, survivorship | joke | Attributed |
+| ST-025 | "The cost of a thing" (Thoreau) | enough, time, cost | quote | Documented (*Walden*, 1854) |
+| ST-026 | Cook Ding's knife （庖丁解牛） | skill, following the grain | parable | Traditional (*Zhuangzi*) |
+| ST-027 | Bohr's horseshoe | belief, luck | anecdote | Attributed, likely embellished |
+| ST-028 | "I can resist everything except temptation" (Wilde) | self-knowledge, willpower | joke | Documented (1892) |

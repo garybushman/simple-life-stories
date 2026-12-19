@@ -78,3 +78,52 @@ lives in the separate `reagan-humor` repo and is not duplicated here.
 - **End with:** "Where's our factory-default combination?"
 - **Provenance:** Documented — Feynman's own account in *Surely You're
   Joking, Mr. Feynman!* (1985), paraphrased here.
+
+## ST-026 — Cook Ding's knife （庖丁解牛）
+
+- **Theme:** skill, following the grain, knowing where there is room
+- **Hook:** "Cook Ding had used the same knife for nineteen years, and
+  the edge was still like new."
+- **Tell it:** In the *Zhuangzi*, Cook Ding is cutting up an ox for Lord
+  Wenhui, and the work moves almost like music. Asked how his skill got
+  that far, he says what he loves is the Way, beyond mere technique. At
+  first he saw only the whole ox. After three years he no longer saw it
+  whole. Now he follows the natural seams and spaces between the joints,
+  so the blade rarely meets resistance. A good cook changes knives once
+  a year, he says; an ordinary one, once a month. His has cut up
+  thousands of oxen in nineteen years. And still, when he reaches a
+  knotted place, he slows down, watches carefully, and moves the knife
+  almost imperceptibly — until the part falls away.
+- **The turn:** The knife lasts not because he forces it through, but
+  because he finds where there is already room — and slows down where
+  there is not.
+- **Use when:** someone is pushing harder on a problem that might have
+  a seam in it — a person, a system, a piece of work.
+- **Avoid when:** it would be turned into a productivity trick; the
+  story is quieter than that.
+- **End with:** "Where is the space in this one — and where is the knot
+  that asks us to slow down?"
+- **Provenance:** Traditional — *Zhuangzi* 《莊子》, Inner Chapters,
+  ch. 3, 〈養生主〉 ("The Secret of Caring for Life"); paraphrased here.
+
+## ST-027 — Bohr's horseshoe
+
+- **Theme:** belief, luck, holding two ideas lightly
+- **Hook:** "A visitor noticed a horseshoe over the physicist Niels
+  Bohr's door."
+- **Tell it:** The story goes that the visitor, surprised, asked whether
+  Bohr really believed a horseshoe brought luck. Bohr is said to have
+  replied, in effect: "Of course not. But I am told it works even if
+  you don't believe in it."
+- **The turn:** He neither defends the superstition nor makes a show of
+  rejecting it. The horseshoe stays; so does the joke.
+- **Use when:** a small ritual, habit, or superstition is doing no harm
+  and arguing about it would cost more than it is worth.
+- **Avoid when:** the belief in question is actually steering a serious
+  decision.
+- **End with:** "Which of our horseshoes are we keeping — and do we
+  need to believe in them to keep them?"
+- **Provenance:** Attributed, likely embellished — the anecdote is told
+  of Bohr from the mid-1950s onward, with no direct evidence in his own
+  writings; versions differ on whose door, and whose line, it was.
+  Tell it as "the story goes."

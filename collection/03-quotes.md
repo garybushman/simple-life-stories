@@ -74,3 +74,21 @@ lamps attract moths.
 - **End with:** "Which road are we making by walking it?"
 - **Provenance:** Documented — Lu Xun, 《故乡》, first published in
   《新青年》 1921; collected in 《呐喊》.
+
+## ST-025 — "The cost of a thing" (Thoreau)
+
+- **Theme:** enough, time, what things really cost
+- **Quote:** "The cost of a thing is the amount of what I will call life
+  which is required to be exchanged for it, immediately or in the long
+  run." — Henry David Thoreau
+- **Context:** From "Economy," the opening chapter of *Walden*, where
+  Thoreau keeps accounts not only in dollars but in hours of life. The
+  line usually circulates in a tidier paraphrase — "the price of
+  anything is the amount of life you exchange for it" — which is not
+  quite what he wrote.
+- **Use when:** something looks cheap, or expensive, only because the
+  price tag is doing all the talking — a purchase, a job, a commitment.
+- **Avoid when:** it would turn into a lecture about frugality; the
+  quote asks a question, it does not settle one.
+- **End with:** "What did that actually cost, in life?"
+- **Provenance:** Documented — *Walden* (1854), ch. I, "Economy."
