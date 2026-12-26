@@ -92,3 +92,40 @@ lamps attract moths.
   quote asks a question, it does not settle one.
 - **End with:** "What did that actually cost, in life?"
 - **Provenance:** Documented — *Walden* (1854), ch. I, "Economy."
+
+## ST-029 — "Alone: in bad company" (Bierce)
+
+- **Theme:** solitude, self-knowledge, the company we keep with ourselves
+- **Quote:** "Alone, adj. In bad company." — Ambrose Bierce
+- **Context:** One of the mock definitions in Bierce's satirical
+  dictionary. A normal dictionary would say alone means by oneself.
+  Bierce adds the uncomfortable part: by yourself is not automatically
+  good company.
+- **Use when:** being alone is being treated as automatically peaceful,
+  or being with people as automatically better; the definition refuses
+  both shortcuts.
+- **Avoid when:** someone is lonely and needs company, not a definition
+  of their problem.
+- **End with:** "When you're alone, whose company are you in?"
+- **Provenance:** Documented — *The Cynic's Word Book* (1906),
+  republished as *The Devil's Dictionary* (1911), entry "Alone."
+
+## ST-032 — "Not young enough to know everything" (Barrie)
+
+- **Theme:** youthful certainty, aging, knowing what you don't know
+- **Quote:** "I'm not young enough to know everything." — J. M. Barrie,
+  spoken by Ernest in *The Admirable Crichton*
+- **Context:** Ernest fancies himself an epigrammatist and delivers the
+  line in Act I; when it does not land, he repeats it. The line is now
+  usually credited to Oscar Wilde, which is part of its history: it
+  sounds like Wilde, so Wilde got it.
+- **Use when:** certainty is doing the talking — your own included —
+  and a self-directed joke would lower the temperature better than a
+  correction.
+- **Avoid when:** aimed at a young person as a put-down; the joke works
+  when the speaker includes himself.
+- **End with:** "What did you know for sure at seventeen that you are
+  less sure of now?"
+- **Provenance:** Documented — J. M. Barrie, *The Admirable Crichton*
+  (first produced 1902; published 1918), Act I. Often misattributed to
+  Oscar Wilde; no Wilde source is known.

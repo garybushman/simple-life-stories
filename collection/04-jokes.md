@@ -93,3 +93,25 @@ inside the laugh. Attribution for jokes is often murky; labels say so.
 - **Provenance:** Documented — *Lady Windermere's Fan*, Act I; first
   performed 1892, published 1893. A character's line, not Wilde
   speaking for himself.
+
+## ST-030 — "Never more than one cigar at a time" (Twain)
+
+- **Theme:** moderation as a technicality, rules we design to pass
+- **Hook:** "At his seventieth birthday dinner, Mark Twain explained
+  his rules for longevity."
+- **Tell it:** Twain said he had reached seventy by sticking to a scheme
+  of life that would kill anybody else. On smoking, he was strict:
+  "I have made it a rule never to smoke more than one cigar at a
+  time." And, as an example to others, never to smoke when asleep —
+  and never to refrain when awake.
+- **The turn:** The rule sounds like moderation and is, technically,
+  a rule. It just happens to forbid almost nothing he wanted to do.
+- **Use when:** a personal rule, a policy, or a resolution is being
+  praised for its strictness without anyone checking what it actually
+  forbids.
+- **Avoid when:** the habit under discussion is doing real harm and the
+  joke would help someone dodge it.
+- **End with:** "Which of our rules are one-cigar rules?"
+- **Provenance:** Documented — Twain's seventieth-birthday speech at
+  Delmonico's, New York, 5 December 1905. The cigar joke circulated
+  before Twain used it; he popularized it rather than inventing it.

@@ -33,3 +33,7 @@ renumbered; the training repo references stories by these IDs.
 | ST-026 | Cook Ding's knife （庖丁解牛） | skill, following the grain | parable | Traditional (*Zhuangzi*) |
 | ST-027 | Bohr's horseshoe | belief, luck | anecdote | Attributed, likely embellished |
 | ST-028 | "I can resist everything except temptation" (Wilde) | self-knowledge, willpower | joke | Documented (1892) |
+| ST-029 | "Alone: in bad company" (Bierce) | solitude, self-knowledge | quote | Documented (1906/1911) |
+| ST-030 | "Never more than one cigar at a time" (Twain) | moderation as technicality | joke | Documented (1905 speech) |
+| ST-031 | "You lose" (Coolidge) | not taking the bait | anecdote | Likely apocryphal |
+| ST-032 | "Not young enough to know everything" (Barrie) | youthful certainty | quote | Documented (Barrie, 1902/1918) |

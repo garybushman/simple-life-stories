@@ -127,3 +127,24 @@ lives in the separate `reagan-humor` repo and is not duplicated here.
   of Bohr from the mid-1950s onward, with no direct evidence in his own
   writings; versions differ on whose door, and whose line, it was.
   Tell it as "the story goes."
+
+## ST-031 — "You lose" (Coolidge)
+
+- **Theme:** not taking the bait, economy of words, other people's games
+- **Hook:** "A dinner guest is said to have told President Calvin
+  Coolidge she had bet she could get more than two words out of him."
+- **Tell it:** "Silent Cal" considered the proposition and replied,
+  "You lose." Two words, bet settled, dinner continued. The best part
+  may be the footnote: when the story was told at an Associated Press
+  luncheon in 1924, Coolidge himself called it a Washington rumor
+  "without any foundation" — which is also a pretty good reply.
+- **The turn:** She set the terms of a game about his silence; the
+  shortest possible answer ended the game instead of playing it.
+- **Use when:** someone is trying to draw you into performing —
+  talking more, reacting bigger, defending yourself on their terms.
+- **Avoid when:** the other person genuinely needs words from you;
+  economy is not the same as withholding.
+- **End with:** "What is the two-word answer to this one?"
+- **Provenance:** Likely apocryphal — the anecdote was in print by
+  April 1924, and Coolidge denied it at the time. Tell it as a story
+  about a reply, not as a documented dinner.
