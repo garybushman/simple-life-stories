@@ -129,3 +129,46 @@ lamps attract moths.
 - **Provenance:** Documented — J. M. Barrie, *The Admirable Crichton*
   (first produced 1902; published 1918), Act I. Often misattributed to
   Oscar Wilde; no Wilde source is known.
+
+## ST-033 — "The price of everything" (Wilde)
+
+- **Theme:** cynicism, sentimentality, two kinds of blindness
+- **Quote:** "What is a cynic?" — "A man who knows the price of
+  everything and the value of nothing." — Oscar Wilde, Lord Darlington
+  in *Lady Windermere's Fan*
+- **Context:** The line is usually quoted alone, as a verdict on cynics.
+  In the play it gets an immediate answer: a sentimentalist, Cecil
+  Graham replies, is a man who sees an absurd value in everything and
+  does not know the market price of any single thing. Wilde gives both
+  sides a definition, and neither side comes off well.
+- **Use when:** a discussion has split into people who only count costs
+  and people who only feel values, and each side thinks it is the
+  realistic one.
+- **Avoid when:** it would be used to sneer at someone for caring about
+  money, or for caring about something money cannot measure.
+- **End with:** "Which definition are we closer to today — and is that
+  the one we would have chosen?"
+- **Provenance:** Documented — *Lady Windermere's Fan*, Act III; first
+  performed 1892, published 1893. A character's line, answered in the
+  next breath by another character.
+
+## ST-036 — "The triumph of hope over experience" (Johnson)
+
+- **Theme:** trying again, hope against the evidence, second attempts
+- **Quote:** "It was the triumph of hope over experience." — Samuel
+  Johnson, on a man who remarried soon after an unhappy marriage
+- **Context:** Boswell records the remark among Johnson's table talk:
+  a gentleman who had been very unhappy in marriage married again
+  immediately after his wife died. Johnson's verdict is dry, but not
+  quite unkind — hope won, and he lets the listener decide whether
+  that is foolish or human.
+- **Use when:** someone is trying again at something that went badly
+  before — a business, a habit, a relationship — and the room is
+  tempted to treat experience as the final word.
+- **Avoid when:** aimed at a real second marriage as a joke at the
+  couple's expense; the line works best aimed at ourselves.
+- **End with:** "Where is hope currently beating experience in your
+  life — and do you want it to?"
+- **Provenance:** Attributed — recorded in James Boswell, *Life of
+  Samuel Johnson* (1791), among recollections of Johnson's talk
+  supplied by others; exact wording rests on that account.

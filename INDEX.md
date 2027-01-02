@@ -37,3 +37,7 @@ renumbered; the training repo references stories by these IDs.
 | ST-030 | "Never more than one cigar at a time" (Twain) | moderation as technicality | joke | Documented (1905 speech) |
 | ST-031 | "You lose" (Coolidge) | not taking the bait | anecdote | Likely apocryphal |
 | ST-032 | "Not young enough to know everything" (Barrie) | youthful certainty | quote | Documented (Barrie, 1902/1918) |
+| ST-033 | "The price of everything" (Wilde) | cynicism, sentimentality | quote | Documented (1892) |
+| ST-034 | "The report of my death was an exaggeration" (Twain) | rumors, deadpan denial | anecdote | Documented (1897) |
+| ST-035 | "Excuse my dust" (Dorothy Parker) | last words, self-deprecation | joke | Documented (1925) |
+| ST-036 | "The triumph of hope over experience" (Johnson) | trying again, hope vs. evidence | quote | Attributed (Boswell, 1791) |

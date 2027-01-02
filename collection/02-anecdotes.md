@@ -148,3 +148,30 @@ lives in the separate `reagan-humor` repo and is not duplicated here.
 - **Provenance:** Likely apocryphal — the anecdote was in print by
   April 1924, and Coolidge denied it at the time. Tell it as a story
   about a reply, not as a documented dinner.
+
+## ST-034 — "The report of my death was an exaggeration" (Twain)
+
+- **Theme:** rumors, deadpan denial, correcting the record
+- **Hook:** "In 1897, newspapers reported that Mark Twain was dying
+  in poverty in London."
+- **Tell it:** Twain was in London, alive, and working. A cousin of
+  his had been seriously ill there and recovered; the illness had
+  somehow become Twain's, and then become his death. His written
+  reply was flat and exact: "The report of my illness grew out of
+  his illness; the report of my death was an exaggeration." The
+  newspapers promptly improved it into the famous version —
+  "Reports of my death are greatly exaggerated" — which Twain
+  himself never quite wrote.
+- **The turn:** He corrects a death report the way you would correct
+  a weather forecast, and the understatement does all the work. Even
+  the misquote is part of the story: the rumor kept editing itself.
+- **Use when:** a rumor, a headline, or a group chat has run ahead
+  of the facts, and a calm, exact correction would land better than
+  outrage.
+- **Avoid when:** the false report has actually harmed someone and
+  needs more than wit in response.
+- **End with:** "What is the exact, flat sentence that corrects
+  this one?"
+- **Provenance:** Documented — Twain's note of 31 May 1897 to
+  reporter Frank Marshall White, published in the *New York Journal*,
+  2 June 1897. The popular wording is a newspaper improvement.

@@ -115,3 +115,28 @@ inside the laugh. Attribution for jokes is often murky; labels say so.
 - **Provenance:** Documented — Twain's seventieth-birthday speech at
   Delmonico's, New York, 5 December 1905. The cigar joke circulated
   before Twain used it; he popularized it rather than inventing it.
+
+## ST-035 — "Excuse my dust" (Dorothy Parker)
+
+- **Theme:** last words, self-deprecation, leaving without a speech
+- **Hook:** "Asked to write her own epitaph, Dorothy Parker needed
+  three words."
+- **Tell it:** In 1925 *Vanity Fair* asked well-known people to
+  compose their own epitaphs — a chance, as the magazine put it, to
+  say the last word. Parker submitted a drawing of a headstone
+  reading: "Excuse my dust." The phrase was not hers originally; it
+  was a joke sign drivers put on the backs of early automobiles, for
+  the benefit of whoever they had just passed. She borrowed a
+  bumper sticker and made it a farewell.
+- **The turn:** Most epitaphs ask to be remembered. Hers apologizes
+  for the mess and keeps moving — which, of course, is why people
+  remember it.
+- **Use when:** talking about how we want to be remembered, or when
+  a grand farewell is being overbuilt and a small one would be
+  truer.
+- **Avoid when:** someone is actually grieving; the joke is for the
+  living, about themselves.
+- **End with:** "What three words would you actually want?"
+- **Provenance:** Documented — *Vanity Fair*, June 1925, "A Group of
+  Artists Write Their Own Epitaphs." Parker chose the phrase; she
+  did not coin it.
